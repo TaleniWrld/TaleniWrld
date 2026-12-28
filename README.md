@@ -7,12 +7,13 @@ Data analyst and automation builder in Windhoek, Namibia. I turn official data a
 | Project | What it does | Built with |
 |---------|--------------|------------|
 | [**Namibia Economic Monitor**](https://github.com/TaleniWrld/Namibian-Economic-Indicator-Dashboard) | Source-led macro dashboard for Namibia. Official NSA, Bank of Namibia and World Bank series, with source, period, retrieval time and revision status on every reading. | Python, JavaScript · 65 automated tests |
+| [**Trading Research**](https://github.com/TaleniWrld/trading-research) | Backtest reports for Millenium and Centurion, two closed-source automated trading systems, with cost checks and the weaker periods included. | MQL5, Python, C++ |
 | [**Orion**](https://github.com/TaleniWrld/Orion) | Offline study dashboard for courses, notes, practice and planning. | JavaScript |
 | [**Veyra**](https://www.veyra-ops.workers.dev) | Workflow automation for Namibian SMEs: invoice reconciliation, management reporting and client portals. | Cloudflare Workers, D1 |
 
 ## Stack
 
-Python · JavaScript · SQL · Cloudflare Workers · D1 · MQL5 · data visualisation
+Python · JavaScript · SQL · Cloudflare Workers · D1 · MQL5 · C++ · data visualisation
 
 ## How I work
 
